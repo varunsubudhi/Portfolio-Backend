@@ -1,6 +1,7 @@
 {
   "name": "webflow-ai-backend",
   "version": "1.0.0",
+  "type": "module",
   "description": "Vercel backend for Webflow AI chat integration",
   "main": "api/ask.js",
   "scripts": {
