@@ -17,10 +17,14 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "openai": "^4.20.0"
+    "openai": "^4.104.0"
   },
   "devDependencies": {
     "vercel": "^32.5.0"
+  },
+  "overrides": {
+    "debug": "^4.3.1",
+    "uuid": "^9.0.0"
   }
 }
 
