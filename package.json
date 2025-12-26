@@ -1,0 +1,25 @@
+{
+  "name": "webflow-ai-backend",
+  "version": "1.0.0",
+  "description": "Vercel backend for Webflow AI chat integration",
+  "main": "api/ask.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel"
+  },
+  "keywords": [
+    "webflow",
+    "openai",
+    "vercel",
+    "ai-chat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.20.0"
+  },
+  "devDependencies": {
+    "vercel": "^32.5.0"
+  }
+}
+
